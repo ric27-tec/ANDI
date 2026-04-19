@@ -1,7 +1,7 @@
 {
-  "name": "stragta-server",
+  "name": "amm-server",
   "version": "1.0.0",
-  "description": "Web server and chatbot API proxy for Stragta",
+  "description": "Web server and chatbot API proxy for Andes Multimedia",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
